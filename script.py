@@ -9,7 +9,7 @@ INPUT_FILE = "domains.txt"  # um dominio por linha
 OUTPUT_FILE = "results.csv"
 MAX_WORKERS = 10  # numero de threads
 REQUEST_TIMEOUT = 10  # segundos para baixar HTML
-GEMINI_API_KEY = "SUA API AQUI"
+GEMINI_API_KEY = "SUA_GEMINI_API_KEY"
 GEMINI_MODEL = "models/gemini-1.5-flash"
 
 # Instrucoes de classificacao (o cliente vai te passar isso)
